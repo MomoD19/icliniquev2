@@ -1,0 +1,51 @@
+/* Shared custom styles for the iClinique static site.
+   Merged from the three source mockups (home / iphone / contact). */
+
+.material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    vertical-align: middle;
+}
+
+/* Frosted card used on the home & iPhone pages */
+.glass-card {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(229, 229, 231, 0.5);
+}
+
+/* Subtle radial mesh behind the home hero */
+.gradient-mesh {
+    background-color: #f9f9fb;
+    background-image: radial-gradient(at 0% 0%, rgba(187, 0, 34, 0.05) 0px, transparent 50%),
+                      radial-gradient(at 50% 0%, rgba(0, 101, 118, 0.05) 0px, transparent 50%);
+}
+
+/* iPhone page hero */
+.hero-gradient {
+    background: linear-gradient(135deg, #ffffff 0%, #f3f3f5 100%);
+}
+
+/* Booking flow step indicators (iPhone page) */
+.step-active {
+    background-color: #bb0022;
+    color: white;
+}
+.step-inactive {
+    background-color: #e4e2e1;
+    color: #1b1c1c;
+}
+
+/* Bento cards (contact page) */
+.bento-card {
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.3s ease;
+}
+.bento-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* Floating WhatsApp button glow (contact page) */
+.whatsapp-float {
+    box-shadow: 0 4px 24px rgba(37, 211, 102, 0.3);
+}
